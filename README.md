@@ -26,6 +26,12 @@
 
 <br />
 
+### **Publications**
+- **Kara, H.** (2026). *Kinematic Calibration of Industrial Robot Arms with Learning-Based (ANN + Differential Evolution) Parameter Optimization* [M.Sc. thesis, Ondokuz Mayıs University; in Turkish]. YÖK National Thesis Center, Thesis No. 1034222. · [Project page](https://github.com/hazalkara/robot-kinematic-calibration)
+- **Kara, H.**, & Sancaktar, İ. (2025). *Reduction of Forward Kinematic Errors Arising from Nominal DH Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks.* 18th International İstanbul Scientific Research Congress Proceedings Book, Vol. 3. ISBN 978-9952-610-19-2. [doi:10.30546/19023.978-9952-610-19-2.2025.5114](https://doi.org/10.30546/19023.978-9952-610-19-2.2025.5114)
+
+<br />
+
 ### **Reach out to me**
 [ <img width="22" src="https://unpkg.com/simple-icons@v9/icons/linkedin.svg"  align="left" />][linkedin]
 [ <img width="22" src="https://unpkg.com/simple-icons@v9/icons/instagram.svg"  align="left" />][instagram]
