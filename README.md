@@ -19,6 +19,7 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 
 | Project | What it shows |
 |---|---|
+| [**greenhouse-harvest-tracking**](https://github.com/hazalkara/greenhouse-harvest-tracking) | AI-based harvest prediction for tomato greenhouses · ESP32 sensor modules over ESP-NOW, custom PCBs, Firebase, mobile app, regression models · harvest within **±3 days** · TÜBİTAK BiGG |
 | [**robot-kinematic-calibration**](https://github.com/hazalkara/robot-kinematic-calibration) | M.Sc. thesis · Hybrid ANN + Differential Evolution calibration of a UR5 arm · 3D RMSE **2.87 → 1.07 mm** |
 | [**dh-forward-kinematics-ann**](https://github.com/hazalkara/dh-forward-kinematics-ann) | Conference paper · ANN compensation of DH-parameter errors · **2.85 → 0.16 mm** (94.4%) |
 | [**osta_harvesting_robot**](https://github.com/hazalkara/osta_harvesting_robot) | TÜBİTAK 1501 greenhouse harvesting robot · four 6-DOF arms, stereo vision, LiDAR · arm calibration, vision, control PCBs |
@@ -34,7 +35,6 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 - [hand_control_drone](https://github.com/hazalkara/hand_control_drone) — wearable gesture controller for a drone (MPU6050, nRF24L01, signal filtering)
 - [image-retrieval-python](https://github.com/hazalkara/image-retrieval-python) — content-based image retrieval on CIFAR-10 (colour histograms vs. HOG, mAP)
 - [signal-processing-fir-fourier](https://github.com/hazalkara/signal-processing-fir-fourier) — FIR filter design, 2D image filtering, DFT compression
-- AI-based harvest tracking system for tomato greenhouses — IoT sensor network + yield forecasting (private repository)
 
 </details>
 
