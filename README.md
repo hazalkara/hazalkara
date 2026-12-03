@@ -11,7 +11,7 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 - 🤖 Robot arm **kinematics & calibration** (DH modelling, ANN, evolutionary optimisation, ROS 2)
 - 👁️ **Computer vision** for robotics: stereo depth, detection, harvest cut-point localisation
 - ✈️ **UAV flight control**: STM32 flight controller, PID tuning, 6-DOF modelling & simulation, INS
-- 🔌 **Embedded hardware**: multi-layer PCB design (Altium), STM32 / AVR / ESP32 firmware
+- 🔌 **Embedded hardware**: multi-layer PCB design (Altium, KiCad), STM32 / AVR / ESP32 firmware
 
 ---
 
@@ -95,6 +95,7 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 <img src="https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white" alt="ESP32">
 <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
 <img src="https://img.shields.io/badge/Altium%20Designer-A5915F?logo=altiumdesigner&logoColor=white" alt="Altium Designer">
+<img src="https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white" alt="KiCad">
 
 **Methods**
 <br>
