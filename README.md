@@ -63,8 +63,10 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 
 ### 🎓 Education
 
-- **M.Sc., Electrical & Electronics Engineering** — Ondokuz Mayıs University · 2026 · Thesis on robot kinematic calibration
-- **B.Sc., Electrical & Electronics Engineering** — Ondokuz Mayıs University · 2022
+- **M.Sc., Electrical & Electronics Engineering** (thesis) — Ondokuz Mayıs University · 2026 · **GPA 3.63 / 4.00** · Thesis on robot kinematic calibration
+- **B.Sc., Electrical & Electronics Engineering** — Ondokuz Mayıs University · 2022 · **GPA 3.26 / 4.00** · **2nd in department**
+
+<sub>Both degrees come with an English-language <b>Diploma Supplement</b> following the European Commission / Council of Europe / UNESCO model for international recognition (M.Sc. supplement in preparation).</sub>
 
 ### 🤝 Volunteering
 
