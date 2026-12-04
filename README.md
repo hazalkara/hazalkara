@@ -24,7 +24,7 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 | [**dh-forward-kinematics-ann**](https://github.com/hazalkara/dh-forward-kinematics-ann) | Conference paper · ANN compensation of DH-parameter errors · **2.85 → 0.16 mm** (94.4%) |
 | [**osta_harvesting_robot**](https://github.com/hazalkara/osta_harvesting_robot) | TÜBİTAK 1501 greenhouse harvesting robot · four 6-DOF arms, stereo vision, LiDAR · arm calibration, vision, control PCBs |
 | [**flight_controller**](https://github.com/hazalkara/flight_controller) | STM32F407 flight-control board + firmware (SBUS, IMU, PID, Kalman altitude) · TEKNOFEST award |
-| [**lotus-quadcopter-simulation**](https://github.com/hazalkara/lotus-quadcopter-simulation) | 6-DOF quadcopter model & PID control · Simulink → Python port, root-cause analysis, flight simulation |
+| [**lotus-quadcopter-simulation**](https://github.com/hazalkara/lotus-quadcopter-simulation) | 6-DOF quadcopter model with cascaded PID control (altitude, attitude, x-y position) · Simulink → Python port, root-cause analysis of 5 model bugs, square-route flight within **±3 cm** |
 | [**stereo-tomato-cut-point-detection**](https://github.com/hazalkara/stereo-tomato-cut-point-detection) | Stereo tomato & cut-point detection with a vision-language model + OpenCV / Pydantic validation |
 | [**stereo_vision_distance**](https://github.com/hazalkara/stereo_vision_distance) | DIY stereo camera · calibration, rectification, SGBM + WLS disparity |
 | [**strapdown-ins-mechanization**](https://github.com/hazalkara/strapdown-ins-mechanization) | Strapdown INS in the NED frame · attitude, velocity, position from 100 Hz IMU data |
