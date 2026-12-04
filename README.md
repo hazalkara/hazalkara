@@ -51,7 +51,7 @@ I build robots end to end: from the **PCB and firmware** on the microcontroller,
 - **TEKNOFEST 2022** · Vertical Landing Rocket Competition — **3rd place** · circuit board design and control algorithms
 - **TEKNOFEST 2021** · TÜBİTAK 6th International UAV Competition — **Rotary-Wing Originality Award, 2nd place** · own flight-control board design and firmware
 - **2020** · TÜBİTAK 5th International UAV Competition — **Original Software Award** · in-house flight-control software integrated into a quadcopter
-- **TEKNOFEST finalist** — Fighting UAV Competition
+- **TEKNOFEST 2024** · Fighting UAV Competition — **Finalist**
 
 ### 💼 Experience
 
